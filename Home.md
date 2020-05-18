@@ -10,24 +10,31 @@ Le plugin Historisation ne fait qu’historiser les données, il n’y a pas de 
 
 L’administrateur de la base peut accorder les droits nécessaires au client afin que ce dernier puisse créer au travers de l’application Qgis les tables d’historisation ou non. Dans le cas du non, un « user » client doit être créé avec des droits minimums.
 
-![Fig.1](/images/fig1_role.png)
+![Fig.1](https://github.com/sitn/Historisation/blob/master/images/fig1_role.png)
 
 Au niveau du schéma, il faut définir la sécurité, ainsi que les privilèges par défaut.
+
 Sécurité
-![Fig.2](images/fig2_security.png)
+
+![Fig.2](https://github.com/sitn/Historisation/blob/master/images/fig2_security.png)
 
 Privilèges par défaut
+
 Tables
-![Fig.3](images/fig3_privilege_tbl.png)
+
+![Fig.3](https://github.com/sitn/Historisation/blob/master/images/fig3_privilege_tbl.png)
 
 Séquences
-![Fig.4](images/fig4_privilege_seq.png)
+
+![Fig.4](https://github.com/sitn/Historisation/blob/master/images/fig4_privilege_seq.png)
 
 Fonctions
-![Fig.5](images/fig5_privilege_func.png)
+
+![Fig.5](https://github.com/sitn/Historisation/blob/master/images/fig5_privilege_func.png)
 
 Types
-![Fig.6](images/fig6_privilege_typ.png)
+
+![Fig.6](https://github.com/sitn/Historisation/blob/master/images/fig6_privilege_typ.png)
 
 Les droits des tables à historiser seront ainsi reportés automatiquement sur les tables historiques « *_h ».
 
@@ -140,15 +147,19 @@ Si des attributs de la table de base sont définis dans Qgis comme « Liste de v
 /!\ Attention si on ajoute un attribut dans la table de base après la création de la table « *_h », il faut penser à l’ajouter également dans cette dernière de même s’il s’agit d’une liste, il faut en plus ajouter l’attribut « *_desc ».
 
 1. Ouvrir Qgis
-2. Installer le plugin Historisation contenu dans le dépôt du [SITN](https://sitnintra.ne.ch/projects/qgis_3_repository/sitnqgis.xml) ![fig.7](/images/fig7_logo.png)
+2. Installer le plugin Historisation contenu dans le dépôt du [SITN](https://sitnintra.ne.ch/projects/qgis_3_repository/sitnqgis.xml) ![fig.7](https://github.com/sitn/Historisation/blob/master/images/fig7_logo.png)
 3. Connecter la base PG avec les droits admin (create)
 4. Ouvrir les tables souhaitées
 5. Sélectionner la table à historiser
-6. Cliquer sur le bouton ![Fig.8](/images/fig8_buton.png)
+6. Cliquer sur le bouton ![Fig.8](https://github.com/sitn/Historisation/blob/master/images/fig8_buton.png)
 7. Indiquer un champ libellé qui apparaitra lors des sauvegardes et l’identifiant unique de la table puis Valider
-![Fig.9](/images/fig9_create1.png)
+
+![Fig.9](https://github.com/sitn/Historisation/blob/master/images/fig9_create1.png)
+
 8. Oui
-![Fig.10](/images/fig10_create2.png)
+
+![Fig.10](https://github.com/sitn/Historisation/blob/master/images/fig10_create2.png)
+
 9. Reprendre au point 5 pour toutes les autres tables
 
 Une fois fait vous pouvez effectuer les modifications désirées et enregistrer vos modifications qui seront historisées. La description de cette étape est disponible dans la partie « Côté client ».
@@ -163,7 +174,7 @@ Pour que le plugin Historisation fonctionne, il est nécessaire que l’administ
 2. Connecter la base avec les droits nécessaires (insert, update, delete)
 3. Ouvrir les tables souhaitées ou ouvrir le projet déjà existant
 4. Si ce n’est pas déjà le cas, Installer le plugin Historisation contenu dans le dépôt du [SITN ](https://sitnintra.ne.ch/projects/qgis_3_repository/sitnqgis.xml)
-![fig.7](/images/fig7_logo.png) ce bouton doit apparaître dans la barre d’outils ![Fig.8](/images/fig8_buton.png).
+![fig.7](https://github.com/sitn/Historisation/blob/master/images/fig7_logo.png) ce bouton doit apparaître dans la barre d’outils ![Fig.8](https://github.com/sitn/Historisation/blob/master/images/fig8_buton.png).
  
 L’installation côté client est terminée.
 
@@ -184,6 +195,6 @@ Description des éléments
 7. Les modifications sont à appliquer uniquement aux lignes sélectionnées ou à toutes les lignes
 8. Enregistre toutes les modifications
 
-![Fig.12](/images/fig12_historisation.png)
+![Fig.12](https://github.com/sitn/Historisation/blob/master/images/fig12_historisation.png)
 
 Lors du prochain enregistrement dans la même session Qgis, les mêmes informations sont reprises par défaut. Elles sont modifiables à souhait.
